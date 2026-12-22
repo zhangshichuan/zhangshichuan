@@ -31,9 +31,9 @@ More at **[maxzhang.site/posts](https://maxzhang.site/posts)** — 63 notes, eac
 
 ## 03 — The Star Atlas
 
-<a href="https://github.com/stars/zhangshichuan/lists"><img src="https://raw.githubusercontent.com/zhangshichuan/zhangshichuan/main/assets/atlas.svg" alt="The Star Atlas — 1,623 starred repositories organised into 32 public lists" width="100%" /></a>
+<a href="https://github.com/stars/zhangshichuan/lists"><img src="https://raw.githubusercontent.com/zhangshichuan/zhangshichuan/main/assets/atlas.svg" alt="The Star Atlas — 1,650 starred repositories organised into 32 public lists" width="100%" /></a>
 
-Every repository I star gets sorted into one of **32 public lists** — one repo, one home. Eight of them cover AI end to end: **[Coding Agents & Skills](https://github.com/stars/zhangshichuan/lists/ai-coding-agents-skills)** · **[Agent Platforms & Workflows](https://github.com/stars/zhangshichuan/lists/ai-agent-platforms-workflows)** · **[Models, Training & Research](https://github.com/stars/zhangshichuan/lists/ai-models-training-research)** · **[Generative Media](https://github.com/stars/zhangshichuan/lists/ai-generative-media)** · **[RAG, Memory & Vector Search](https://github.com/stars/zhangshichuan/lists/ai-rag-memory-vector-search)** · **[Infra, Serving & Gateways](https://github.com/stars/zhangshichuan/lists/ai-infra-serving-gateways)** · **[Learning, Papers & Prompts](https://github.com/stars/zhangshichuan/lists/ai-learning-papers-prompts)** · **[Apps & Productivity](https://github.com/stars/zhangshichuan/lists/ai-apps-productivity)** — and the other 24 map the rest of the craft, from React and Vue to databases, devtools and DevOps.
+Every repository I star gets sorted into one of **32 public lists** — one repo, one home. **Nine** of them cover AI end to end, starting with the **[AI · Product Management Playbook](https://github.com/stars/zhangshichuan/lists/ai-product-management-playbook)** — evals, prompt craft, PRDs, teardowns and applied reading picked for AI PMs — followed by **[Coding Agents & Skills](https://github.com/stars/zhangshichuan/lists/ai-coding-agents-skills)** · **[Agent Platforms & Workflows](https://github.com/stars/zhangshichuan/lists/ai-agent-platforms-workflows)** · **[Apps & Productivity](https://github.com/stars/zhangshichuan/lists/ai-apps-productivity)** · **[Models, Training & Research](https://github.com/stars/zhangshichuan/lists/ai-models-training-research)** · **[Generative Media](https://github.com/stars/zhangshichuan/lists/ai-generative-media)** · **[RAG, Memory & Vector Search](https://github.com/stars/zhangshichuan/lists/ai-rag-memory-vector-search)** · **[Infra, Serving & Gateways](https://github.com/stars/zhangshichuan/lists/ai-infra-serving-gateways)** · **[Learning, Papers & Prompts](https://github.com/stars/zhangshichuan/lists/ai-learning-papers-prompts)**. The other 23 map the rest of the craft, from React and Vue to databases, devtools and DevOps.
 
 **[Browse all 32 lists →](https://github.com/stars/zhangshichuan/lists)**
 
@@ -53,7 +53,7 @@ Source → **[zhangshichuan/maxzhang.site](https://github.com/zhangshichuan/maxz
 | **[maxzhang.site/news](https://maxzhang.site/news)** | Daily AI news feed |
 | **[maxzhang.site/photos](https://maxzhang.site/photos)** | Photography |
 | **[maxzhang.site/chat](https://maxzhang.site/chat)** | The Long Table — AI roundtable |
-| **[github.com/stars/zhangshichuan/lists](https://github.com/stars/zhangshichuan/lists)** | The Star Atlas — 1,623 repos, 32 lists |
+| **[github.com/stars/zhangshichuan/lists](https://github.com/stars/zhangshichuan/lists)** | The Star Atlas — 1,650 repos, 32 lists |
 | **[x.com/maxzhang1010](https://x.com/maxzhang1010) · [zsc.guru@qq.com](mailto:zsc.guru@qq.com)** | Short takes · the fastest way to reach me |
 
 <div align="center">
