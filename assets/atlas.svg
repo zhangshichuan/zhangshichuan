@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Star Atlas — 1,623 starred repositories sorted into 32 lists">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Star Atlas — 1,650 starred repositories sorted into 32 lists">
 <rect width="1600" height="900" fill="#0a0e11"/>
 <line x1="64" y1="0" x2="64" y2="900" stroke="#e9e5dc" stroke-opacity="0.024" stroke-width="1"/>
 <line x1="128" y1="0" x2="128" y2="900" stroke="#e9e5dc" stroke-opacity="0.024" stroke-width="1"/>
@@ -42,216 +42,216 @@
 <text x="90" y="58" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="18" font-weight="500" fill="#8fe3c0" letter-spacing="3.2">STAR ATLAS — 03</text>
 <text x="62" y="130" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#e9e5dc" letter-spacing="-2.6">THE STAR ATLAS</text>
 <text x="64" y="174" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" fill="#e9e5dc" fill-opacity="0.55" letter-spacing="-0.2">Every starred repository sorted into one of 32 public lists — curated, not hoarded.</text>
-<text x="1072" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="40" font-weight="500" fill="#e9e5dc" letter-spacing="-1.2">1,623</text>
+<text x="1072" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="40" font-weight="500" fill="#e9e5dc" letter-spacing="-1.2">1,650</text>
 <text x="1072" y="126" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#e9e5dc" fill-opacity="0.38" letter-spacing="1.6">REPOSITORIES</text>
 <text x="1232" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="40" font-weight="500" fill="#e9e5dc" letter-spacing="-1.2">32</text>
 <text x="1232" y="126" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#e9e5dc" fill-opacity="0.38" letter-spacing="1.6">LISTS</text>
-<text x="1392" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="40" font-weight="500" fill="#e9e5dc" letter-spacing="-1.2">8</text>
+<text x="1392" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="40" font-weight="500" fill="#e9e5dc" letter-spacing="-1.2">9</text>
 <text x="1392" y="126" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#e9e5dc" fill-opacity="0.38" letter-spacing="1.6">AI COLLECTIONS</text>
 <rect x="62" y="206" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <rect x="62" y="206" width="3.5" height="136" fill="#8fe3c0"/>
 <text x="76" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">01</text>
-<text x="222" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">100</text>
-<text x="76" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Coding Agents</text>
-<text x="76" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Skills</text>
+<text x="222" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">40</text>
+<text x="76" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">AI Product</text>
+<text x="76" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Management</text>
 <rect x="76" y="324" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="76" y="324" width="53" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
+<rect x="76" y="324" width="21" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
 <rect x="248" y="206" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <rect x="248" y="206" width="3.5" height="136" fill="#8fe3c0"/>
 <text x="262" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">02</text>
-<text x="408" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">30</text>
-<text x="262" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Agent Platforms</text>
-<text x="262" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Workflows</text>
+<text x="408" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">99</text>
+<text x="262" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Coding Agents</text>
+<text x="262" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Skills</text>
 <rect x="262" y="324" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="262" y="324" width="16" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
+<rect x="262" y="324" width="53" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
 <rect x="434" y="206" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <rect x="434" y="206" width="3.5" height="136" fill="#8fe3c0"/>
 <text x="448" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">03</text>
-<text x="594" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">46</text>
-<text x="448" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Apps &amp;</text>
-<text x="448" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Productivity</text>
+<text x="594" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">27</text>
+<text x="448" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Agent Platforms</text>
+<text x="448" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Workflows</text>
 <rect x="448" y="324" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="448" y="324" width="25" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
+<rect x="448" y="324" width="14" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
 <rect x="620" y="206" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <rect x="620" y="206" width="3.5" height="136" fill="#8fe3c0"/>
 <text x="634" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">04</text>
-<text x="780" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">21</text>
-<text x="634" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Models, Training</text>
-<text x="634" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Research</text>
+<text x="780" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">46</text>
+<text x="634" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Apps &amp;</text>
+<text x="634" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Productivity</text>
 <rect x="634" y="324" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="634" y="324" width="11" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
+<rect x="634" y="324" width="25" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
 <rect x="806" y="206" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <rect x="806" y="206" width="3.5" height="136" fill="#8fe3c0"/>
 <text x="820" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">05</text>
-<text x="966" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">35</text>
-<text x="820" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Generative</text>
-<text x="820" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Media</text>
+<text x="966" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">21</text>
+<text x="820" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Models, Training</text>
+<text x="820" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Research</text>
 <rect x="820" y="324" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="820" y="324" width="19" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
+<rect x="820" y="324" width="11" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
 <rect x="992" y="206" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <rect x="992" y="206" width="3.5" height="136" fill="#8fe3c0"/>
 <text x="1006" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">06</text>
-<text x="1152" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">22</text>
-<text x="1006" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">RAG, Memory</text>
-<text x="1006" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Vector Search</text>
+<text x="1152" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">35</text>
+<text x="1006" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Generative</text>
+<text x="1006" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Media</text>
 <rect x="1006" y="324" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1006" y="324" width="12" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
+<rect x="1006" y="324" width="19" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
 <rect x="1178" y="206" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <rect x="1178" y="206" width="3.5" height="136" fill="#8fe3c0"/>
 <text x="1192" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">07</text>
-<text x="1338" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">10</text>
-<text x="1192" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Infra, Serving</text>
-<text x="1192" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Gateways</text>
+<text x="1338" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">22</text>
+<text x="1192" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">RAG, Memory</text>
+<text x="1192" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Vector Search</text>
 <rect x="1192" y="324" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1192" y="324" width="5" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
+<rect x="1192" y="324" width="12" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
 <rect x="1364" y="206" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <rect x="1364" y="206" width="3.5" height="136" fill="#8fe3c0"/>
 <text x="1378" y="234" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">08</text>
-<text x="1524" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">32</text>
-<text x="1378" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Learning, Papers</text>
-<text x="1378" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Prompts</text>
+<text x="1524" y="237" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#8fe3c0" letter-spacing="-1">10</text>
+<text x="1378" y="278" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Infra, Serving</text>
+<text x="1378" y="303" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Gateways</text>
 <rect x="1378" y="324" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1378" y="324" width="17" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
+<rect x="1378" y="324" width="5" height="3.5" fill="#8fe3c0" fill-opacity="1"/>
 <rect x="62" y="354" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="76" y="382" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">09</text>
-<text x="222" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">29</text>
-<text x="76" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">UI &amp; Design</text>
-<text x="76" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Systems</text>
+<text x="222" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">23</text>
+<text x="76" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Learning, Papers</text>
+<text x="76" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Prompts</text>
 <rect x="76" y="472" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="76" y="472" width="16" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="76" y="472" width="12" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="248" y="354" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="262" y="382" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">10</text>
-<text x="408" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">69</text>
-<text x="262" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">State, Data</text>
-<text x="262" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Hooks</text>
+<text x="408" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">29</text>
+<text x="262" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">UI &amp; Design</text>
+<text x="262" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Systems</text>
 <rect x="262" y="472" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="262" y="472" width="37" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="262" y="472" width="16" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="434" y="354" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="448" y="382" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">11</text>
-<text x="594" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">72</text>
-<text x="448" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Vue Ecosystem</text>
-<text x="448" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; UI</text>
+<text x="594" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">69</text>
+<text x="448" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">State, Data</text>
+<text x="448" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Hooks</text>
 <rect x="448" y="472" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="448" y="472" width="39" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="448" y="472" width="37" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="620" y="354" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="634" y="382" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">12</text>
-<text x="780" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">42</text>
-<text x="634" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Full-stack</text>
-<text x="634" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Frameworks</text>
+<text x="780" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">72</text>
+<text x="634" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Vue Ecosystem</text>
+<text x="634" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; UI</text>
 <rect x="634" y="472" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="634" y="472" width="22" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="634" y="472" width="39" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="806" y="354" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="820" y="382" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">13</text>
-<text x="966" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">82</text>
-<text x="820" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">UI Kits, CSS</text>
-<text x="820" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Motion</text>
+<text x="966" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">42</text>
+<text x="820" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Full-stack</text>
+<text x="820" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Frameworks</text>
 <rect x="820" y="472" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="820" y="472" width="44" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="820" y="472" width="22" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="992" y="354" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="1006" y="382" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">14</text>
-<text x="1152" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">97</text>
-<text x="1006" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">3D, Media</text>
-<text x="1006" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Canvas</text>
+<text x="1152" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">82</text>
+<text x="1006" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">UI Kits, CSS</text>
+<text x="1006" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Motion</text>
 <rect x="1006" y="472" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1006" y="472" width="52" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="1006" y="472" width="44" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="1178" y="354" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="1192" y="382" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">15</text>
-<text x="1338" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">57</text>
-<text x="1192" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Editors, Low-code</text>
-<text x="1192" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Admin</text>
+<text x="1338" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">97</text>
+<text x="1192" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">3D, Media</text>
+<text x="1192" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Canvas</text>
 <rect x="1192" y="472" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1192" y="472" width="30" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="1192" y="472" width="52" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="1364" y="354" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="1378" y="382" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">16</text>
-<text x="1524" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">65</text>
-<text x="1378" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Mini Programs</text>
-<text x="1378" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Cross-Platform</text>
+<text x="1524" y="385" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">57</text>
+<text x="1378" y="426" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Editors, Low-code</text>
+<text x="1378" y="451" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Admin</text>
 <rect x="1378" y="472" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1378" y="472" width="35" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="1378" y="472" width="30" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="62" y="502" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="76" y="530" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">17</text>
-<text x="222" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">172</text>
-<text x="76" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">JS/TS Libs, Build</text>
-<text x="76" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Runtime</text>
+<text x="222" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">65</text>
+<text x="76" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Mini Programs</text>
+<text x="76" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Cross-Platform</text>
 <rect x="76" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="76" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="76" y="620" width="35" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="248" y="502" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="262" y="530" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">18</text>
-<text x="408" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">34</text>
-<text x="262" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">CMS, Docs</text>
-<text x="262" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Blogging</text>
+<text x="408" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">172</text>
+<text x="262" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">JS/TS Libs, Build</text>
+<text x="262" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Runtime</text>
 <rect x="262" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="262" y="620" width="18" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="262" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="434" y="502" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="448" y="530" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">19</text>
-<text x="594" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">104</text>
-<text x="448" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">APIs, Auth</text>
-<text x="448" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Services</text>
+<text x="594" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">34</text>
+<text x="448" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">CMS, Docs</text>
+<text x="448" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Blogging</text>
 <rect x="448" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="448" y="620" width="56" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="448" y="620" width="18" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="620" y="502" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="634" y="530" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">20</text>
-<text x="780" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">37</text>
-<text x="634" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Databases, ORM</text>
-<text x="634" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; SQL</text>
+<text x="780" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">104</text>
+<text x="634" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">APIs, Auth</text>
+<text x="634" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Services</text>
 <rect x="634" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="634" y="620" width="20" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="634" y="620" width="56" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="806" y="502" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="820" y="530" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">21</text>
-<text x="966" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">24</text>
-<text x="820" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Visualization</text>
-<text x="820" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Charts</text>
+<text x="966" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">37</text>
+<text x="820" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Databases, ORM</text>
+<text x="820" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; SQL</text>
 <rect x="820" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="820" y="620" width="13" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="820" y="620" width="20" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="992" y="502" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="1006" y="530" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">22</text>
-<text x="1152" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">54</text>
-<text x="1006" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Cloud, K8s</text>
-<text x="1006" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Monitoring</text>
+<text x="1152" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">24</text>
+<text x="1006" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Visualization</text>
+<text x="1006" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Charts</text>
 <rect x="1006" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1006" y="620" width="29" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="1006" y="620" width="13" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="1178" y="502" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="1192" y="530" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">23</text>
-<text x="1338" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">42</text>
-<text x="1192" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Proxies, VPN</text>
-<text x="1192" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Tunnels</text>
+<text x="1338" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">54</text>
+<text x="1192" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Cloud, K8s</text>
+<text x="1192" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Monitoring</text>
 <rect x="1192" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1192" y="620" width="22" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="1192" y="620" width="29" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="1364" y="502" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="1378" y="530" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">24</text>
-<text x="1524" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">33</text>
-<text x="1378" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Ethereum</text>
-<text x="1378" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Crypto</text>
+<text x="1524" y="533" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">42</text>
+<text x="1378" y="574" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Proxies, VPN</text>
+<text x="1378" y="599" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Tunnels</text>
 <rect x="1378" y="620" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="1378" y="620" width="18" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="1378" y="620" width="22" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="62" y="650" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="76" y="678" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">25</text>
-<text x="222" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">38</text>
-<text x="76" y="722" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Self-hosted</text>
-<text x="76" y="747" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Utilities</text>
+<text x="222" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">33</text>
+<text x="76" y="722" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Ethereum</text>
+<text x="76" y="747" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Crypto</text>
 <rect x="76" y="768" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="76" y="768" width="20" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="76" y="768" width="18" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="248" y="650" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="262" y="678" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">26</text>
-<text x="408" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">81</text>
-<text x="262" y="722" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">CLI, Terminal</text>
-<text x="262" y="747" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Git</text>
+<text x="408" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">38</text>
+<text x="262" y="722" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Self-hosted</text>
+<text x="262" y="747" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Utilities</text>
 <rect x="262" y="768" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="262" y="768" width="43" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="262" y="768" width="20" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="434" y="650" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="448" y="678" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">27</text>
-<text x="594" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">16</text>
-<text x="448" y="722" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">CS &amp;</text>
-<text x="448" y="747" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Algorithms</text>
+<text x="594" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">81</text>
+<text x="448" y="722" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">CLI, Terminal</text>
+<text x="448" y="747" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Git</text>
 <rect x="448" y="768" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="448" y="768" width="9" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="448" y="768" width="43" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="620" y="650" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="634" y="678" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">28</text>
-<text x="780" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">61</text>
-<text x="634" y="722" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Courses</text>
+<text x="780" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">77</text>
+<text x="634" y="722" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">Courses, CS</text>
 <text x="634" y="747" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e9e5dc" letter-spacing="-0.45">&amp; Books</text>
 <rect x="634" y="768" width="92" height="3.5" fill="#e9e5dc" fill-opacity="0.1"/>
-<rect x="634" y="768" width="33" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
+<rect x="634" y="768" width="41" height="3.5" fill="#e9e5dc" fill-opacity="0.45"/>
 <rect x="806" y="650" width="174" height="136" fill="#10161b" stroke="#e9e5dc" stroke-opacity="0.13"/>
 <text x="820" y="678" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#e9e5dc" fill-opacity="0.36" letter-spacing="1.2">29</text>
 <text x="966" y="681" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="31" font-weight="500" fill="#e9e5dc" letter-spacing="-1">40</text>
