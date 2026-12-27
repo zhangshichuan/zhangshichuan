@@ -56,6 +56,13 @@ Source → **[zhangshichuan/maxzhang.site](https://github.com/zhangshichuan/maxz
 | **[github.com/stars/zhangshichuan/lists](https://github.com/stars/zhangshichuan/lists)** | The Star Atlas — 1,650 repos, 32 lists |
 | **[x.com/maxzhang1010](https://x.com/maxzhang1010) · [zsc.guru@qq.com](mailto:zsc.guru@qq.com)** | Short takes · the fastest way to reach me |
 
+## 06 — Achievements
+
+<p align="center">
+  <a href="https://github.com/zhangshichuan?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="72" height="72" alt="GitHub Achievement: Quickdraw" /></a>
+  <a href="https://github.com/zhangshichuan?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="72" height="72" alt="GitHub Achievement: Pull Shark" /></a>
+</p>
+
 <div align="center">
   <sub>Night Instrument system · set in Inter &amp; JetBrains Mono · Chengdu, GMT+8</sub>
 </div>
