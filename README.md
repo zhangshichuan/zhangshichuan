@@ -59,6 +59,7 @@ Source → **[zhangshichuan/maxzhang.site](https://github.com/zhangshichuan/maxz
 ## 06 — Achievements
 
 <p align="center">
+  <a href="https://github.com/zhangshichuan?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="72" height="72" alt="GitHub Achievement: YOLO" /></a>
   <a href="https://github.com/zhangshichuan?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="72" height="72" alt="GitHub Achievement: Quickdraw" /></a>
   <a href="https://github.com/zhangshichuan?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="72" height="72" alt="GitHub Achievement: Pull Shark" /></a>
 </p>
